@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../gRPCClient/gRPCClient.csproj" />
+  <Project Path="Iepan_Flaviu_gRPCService.csproj" />
+</Solution>
